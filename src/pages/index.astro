@@ -106,7 +106,7 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
         <ul>
           {
             cooking.map((c, i) => (
-              <li class={i >= COOK_PREVIEW ? 'more' : undefined}>
+              <li class={i >= COOK_PREVIEW ? 'more' : undefined} tabindex={i === COOK_PREVIEW ? -1 : undefined}>
                 {c.photo && <img src={c.photo} alt="" width="900" height="900" loading="lazy" />}
                 {c.recipe ? <a href={c.recipe}>{c.dish} ↗</a> : <span>{c.dish}</span>}
                 <time datetime={c.date}>{shortDate(c.date)}</time>
@@ -204,6 +204,7 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
     const button = e.currentTarget as HTMLButtonElement;
     button.closest('.cooking')!.classList.add('all');
     button.setAttribute('aria-expanded', 'true');
+    button.closest('.cooking')!.querySelector<HTMLElement>('li.more')!.focus();
   });
 
   document.addEventListener('keydown', (e) => {
