@@ -107,9 +107,13 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
           {
             cooking.map((c, i) => (
               <li class={i >= COOK_PREVIEW ? 'more' : undefined} tabindex={i === COOK_PREVIEW ? -1 : undefined}>
-                {c.photo && <img src={c.photo} alt="" width="900" height="900" loading="lazy" />}
+                <div class="snap">
+                  {c.photo && <img src={c.photo} alt="" width="900" height="900" loading="lazy" />}
+                  {c.rating > 0 && <b class:list={['score', { inline: !c.photo }]} title={`${c.rating} out of 5`}>{c.rating}/5</b>}
+                </div>
                 {c.recipe ? <a href={c.recipe}>{c.dish} ↗</a> : <span>{c.dish}</span>}
                 <time datetime={c.date}>{shortDate(c.date)}</time>
+                {c.note && <p class="note">{c.note}</p>}
               </li>
             ))
           }
@@ -454,6 +458,37 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
   .cooking.all .show-all,
   #board.shuffled .cooking.lift .show-all {
     display: none;
+  }
+  .snap {
+    position: relative;
+  }
+  .score {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    padding: 4px 7px;
+    border: 1.5px solid currentColor;
+    border-radius: 999px;
+    background: var(--orange);
+    font-size: 12px;
+    transform: rotate(8deg);
+  }
+  .score.inline {
+    position: static;
+    display: inline-block;
+    margin-bottom: 6px;
+  }
+  .note {
+    margin: 4px 0 0;
+    font-size: 13px;
+    font-style: italic;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  #board.shuffled .cooking.lift .note {
+    -webkit-line-clamp: unset;
   }
   .cooking li:hover img {
     transform: rotate(-2deg) scale(1.04);
