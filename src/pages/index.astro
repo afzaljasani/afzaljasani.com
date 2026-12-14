@@ -109,7 +109,7 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
               <li class={i >= COOK_PREVIEW ? 'more' : undefined} tabindex={i === COOK_PREVIEW ? -1 : undefined}>
                 <div class="snap">
                   {c.photo && <img src={c.photo} alt="" width="900" height="900" loading="lazy" />}
-                  {c.rating > 0 && <b class="score" title={`${c.rating} out of 5`}>{c.rating}/5</b>}
+                  {c.rating > 0 && <b class:list={['score', { inline: !c.photo }]} title={`${c.rating} out of 5`}>{c.rating}/5</b>}
                 </div>
                 {c.recipe ? <a href={c.recipe}>{c.dish} ↗</a> : <span>{c.dish}</span>}
                 <time datetime={c.date}>{shortDate(c.date)}</time>
@@ -472,6 +472,11 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
     background: var(--orange);
     font-size: 12px;
     transform: rotate(8deg);
+  }
+  .score.inline {
+    position: static;
+    display: inline-block;
+    margin-bottom: 6px;
   }
   .note {
     margin: 4px 0 0;
