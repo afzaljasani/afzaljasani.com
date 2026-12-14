@@ -3,5 +3,11 @@
   { "dish": "Spiced chicken breast", "date": "2026-10-11", "photo": "/cooking/spiced-chicken.jpg", "recipe": "" },
   { "dish": "Korean short ribs", "date": "2026-10-05", "photo": "/cooking/korean-short-ribs.jpg", "recipe": "" },
   { "dish": "New York strip steak", "date": "2026-09-28", "photo": "/cooking/ny-strip-steak.jpg", "recipe": "" },
-  { "dish": "Lemon spaghetti", "date": "2026-09-28", "photo": "/cooking/lemon-spaghetti.jpg", "recipe": "" }
+  { "dish": "Lemon spaghetti", "date": "2026-09-28", "photo": "/cooking/lemon-spaghetti.jpg", "recipe": "" },
+  { "dish": "Steak and mushrooms", "date": "2026-09-22", "photo": "/cooking/steak-and-mushrooms.jpg", "recipe": "" },
+  { "dish": "Thai-style steak salad", "date": "2026-06-14", "photo": "/cooking/thai-steak-salad.jpg", "recipe": "" },
+  { "dish": "Steak sandwich with caramelized onions", "date": "2026-01-26", "photo": "/cooking/steak-sandwich.jpg", "recipe": "" },
+  { "dish": "Garlic focaccia", "date": "2026-01-25", "photo": "/cooking/garlic-focaccia.jpg", "recipe": "" },
+  { "dish": "Chocolate chip banana bread", "date": "2025-11-14", "photo": "/cooking/banana-bread-2025-11.jpg", "recipe": "" },
+  { "dish": "Chocolate chip banana bread", "date": "2025-07-27", "photo": "/cooking/banana-bread-2025-07.jpg", "recipe": "" }
 ]
