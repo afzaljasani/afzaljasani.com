@@ -7,6 +7,7 @@ import projects from '../data/projects.json';
 import { getPosts } from '../posts';
 
 const posts = (await getPosts()).slice(0, 4);
+const COOK_PREVIEW = 6;
 const shortDate = (d: string) =>
   new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: '2-digit', timeZone: 'UTC' });
 const spineColors = ['#f6c445', '#efe9dd', '#ff5b2e', '#f3a6c8', '#1f8a5b', '#efe9dd'];
@@ -104,8 +105,8 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
         <h2><span>Cook log</span></h2>
         <ul>
           {
-            cooking.map((c) => (
-              <li>
+            cooking.map((c, i) => (
+              <li class={i >= COOK_PREVIEW ? 'more' : undefined} tabindex={i === COOK_PREVIEW ? -1 : undefined}>
                 {c.photo && <img src={c.photo} alt="" width="900" height="900" loading="lazy" />}
                 {c.recipe ? <a href={c.recipe}>{c.dish} ↗</a> : <span>{c.dish}</span>}
                 <time datetime={c.date}>{shortDate(c.date)}</time>
@@ -113,6 +114,13 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
             ))
           }
         </ul>
+        {
+          cooking.length > COOK_PREVIEW && (
+            <button class="show-all" type="button" aria-expanded="false">
+              All {cooking.length} dishes
+            </button>
+          )
+        }
       </section>
 
       <section
@@ -192,7 +200,14 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
           ask(input.value);
         })
       );
-      document.addEventListener('keydown', (e) => {
+      document.querySelector<HTMLButtonElement>('.show-all')?.addEventListener('click', (e) => {
+    const button = e.currentTarget as HTMLButtonElement;
+    button.closest('.cooking')!.classList.add('all');
+    button.setAttribute('aria-expanded', 'true');
+    button.closest('.cooking')!.querySelector<HTMLElement>('li.more')!.focus();
+  });
+
+  document.addEventListener('keydown', (e) => {
         if (e.key === '/' && document.activeElement !== input) {
           e.preventDefault();
           input.focus();
@@ -417,6 +432,28 @@ const description = 'Afzal Jasani. Los Angeles. Reads most of the time, writes s
     border-radius: 12px;
     object-fit: cover;
     transition: transform 0.2s;
+  }
+  .cooking li.more {
+    display: none;
+  }
+  .cooking.all li.more,
+  #board.shuffled .cooking.lift li.more {
+    display: flex;
+  }
+  .show-all {
+    margin-top: 14px;
+    padding: 6px 12px;
+    border: 1.5px solid currentColor;
+    border-radius: 999px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .cooking.all .show-all,
+  #board.shuffled .cooking.lift .show-all {
+    display: none;
   }
   .cooking li:hover img {
     transform: rotate(-2deg) scale(1.04);
