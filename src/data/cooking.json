@@ -1,13 +1,13 @@
 [
-  { "dish": "Shrimp pappardelle", "date": "2026-11-04", "photo": "/cooking/shrimp-pappardelle.jpg", "recipe": "", "rating": 0, "note": "" },
-  { "dish": "Spiced chicken breast", "date": "2026-10-11", "photo": "/cooking/spiced-chicken.jpg", "recipe": "", "rating": 0, "note": "" },
-  { "dish": "Korean short ribs", "date": "2026-10-05", "photo": "/cooking/korean-short-ribs.jpg", "recipe": "https://swahilifood.com/mains/viral-one-pot-spiced-ribs-rice-recipe-7m-views-on-instagram/", "rating": 0, "note": "" },
-  { "dish": "New York strip steak", "date": "2026-09-28", "photo": "/cooking/ny-strip-steak.jpg", "recipe": "", "rating": 0, "note": "" },
-  { "dish": "Lemon spaghetti", "date": "2026-09-28", "photo": "/cooking/lemon-spaghetti.jpg", "recipe": "", "rating": 0, "note": "" },
-  { "dish": "Steak and mushrooms", "date": "2026-09-22", "photo": "/cooking/steak-and-mushrooms.jpg", "recipe": "", "rating": 0, "note": "" },
-  { "dish": "Thai-style steak salad", "date": "2026-06-14", "photo": "/cooking/thai-steak-salad.jpg", "recipe": "https://www.platingsandpairings.com/30-minute-thai-beef-salad/", "rating": 0, "note": "" },
-  { "dish": "Steak sandwich with caramelized onions", "date": "2026-01-26", "photo": "/cooking/steak-sandwich.jpg", "recipe": "", "rating": 0, "note": "" },
-  { "dish": "Garlic focaccia", "date": "2026-01-25", "photo": "/cooking/garlic-focaccia.jpg", "recipe": "", "rating": 0, "note": "" },
-  { "dish": "Chocolate chip banana bread", "date": "2025-11-14", "photo": "/cooking/banana-bread-2025-11.jpg", "recipe": "https://www.allrecipes.com/recipe/20144/banana-banana-bread/", "rating": 0, "note": "" },
-  { "dish": "Chocolate chip banana bread", "date": "2025-07-27", "photo": "/cooking/banana-bread-2025-07.jpg", "recipe": "https://www.allrecipes.com/recipe/20144/banana-banana-bread/", "rating": 0, "note": "" }
+  { "dish": "Shrimp pappardelle", "date": "2026-11-04", "photo": "/cooking/shrimp-pappardelle.jpg", "recipe": "", "rating": 5, "note": "" },
+  { "dish": "Spiced chicken breast", "date": "2026-10-11", "photo": "/cooking/spiced-chicken.jpg", "recipe": "", "rating": 4, "note": "" },
+  { "dish": "Korean short ribs", "date": "2026-10-05", "photo": "/cooking/korean-short-ribs.jpg", "recipe": "https://swahilifood.com/mains/viral-one-pot-spiced-ribs-rice-recipe-7m-views-on-instagram/", "rating": 5, "note": "" },
+  { "dish": "New York strip steak", "date": "2026-09-28", "photo": "/cooking/ny-strip-steak.jpg", "recipe": "", "rating": 5, "note": "" },
+  { "dish": "Lemon spaghetti", "date": "2026-09-28", "photo": "/cooking/lemon-spaghetti.jpg", "recipe": "", "rating": 5, "note": "" },
+  { "dish": "Steak and mushrooms", "date": "2026-09-22", "photo": "/cooking/steak-and-mushrooms.jpg", "recipe": "", "rating": 4, "note": "" },
+  { "dish": "Thai-style steak salad", "date": "2026-06-14", "photo": "/cooking/thai-steak-salad.jpg", "recipe": "https://www.platingsandpairings.com/30-minute-thai-beef-salad/", "rating": 5, "note": "" },
+  { "dish": "Steak sandwich with caramelized onions", "date": "2026-01-26", "photo": "/cooking/steak-sandwich.jpg", "recipe": "", "rating": 5, "note": "" },
+  { "dish": "Garlic focaccia", "date": "2026-01-25", "photo": "/cooking/garlic-focaccia.jpg", "recipe": "", "rating": 4, "note": "" },
+  { "dish": "Chocolate chip banana bread", "date": "2025-11-14", "photo": "/cooking/banana-bread-2025-11.jpg", "recipe": "https://www.allrecipes.com/recipe/20144/banana-banana-bread/", "rating": 5, "note": "" },
+  { "dish": "Chocolate chip banana bread", "date": "2025-07-27", "photo": "/cooking/banana-bread-2025-07.jpg", "recipe": "https://www.allrecipes.com/recipe/20144/banana-banana-bread/", "rating": 5, "note": "" }
 ]
